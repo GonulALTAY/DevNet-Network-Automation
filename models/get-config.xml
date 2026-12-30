@@ -1,0 +1,6 @@
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="101">
+  <get-config>
+    <source><running/></source>
+    <filter type="subtree"><interfaces xmlns="urn:example:lab-interfaces"/></filter>
+  </get-config>
+</rpc>

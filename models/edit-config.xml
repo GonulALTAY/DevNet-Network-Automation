@@ -1,0 +1,14 @@
+<rpc xmlns="urn:ietf:params:xml:ns:netconf:base:1.0" message-id="102">
+  <edit-config>
+    <target><running/></target>
+    <default-operation>merge</default-operation>
+    <config>
+      <interfaces xmlns="urn:example:lab-interfaces">
+        <interface>
+          <name>Gi0/2</name><description>Research link</description>
+          <enabled>true</enabled><address>198.51.100.1/30</address>
+        </interface>
+      </interfaces>
+    </config>
+  </edit-config>
+</rpc>

@@ -1,0 +1,41 @@
+DRY RUN {
+  "result": "dry-run",
+  "plan": [
+    {
+      "interface": "Gi0/1",
+      "change": "update",
+      "before": {
+        "name": "Gi0/1",
+        "description": "Old label",
+        "enabled": true,
+        "address": "192.0.2.1/30"
+      },
+      "after": {
+        "name": "Gi0/1",
+        "description": "Management",
+        "enabled": true,
+        "address": "192.0.2.1/30"
+      }
+    },
+    {
+      "interface": "Gi0/2",
+      "change": "update",
+      "before": {
+        "name": "Gi0/2",
+        "description": "Unused",
+        "enabled": false,
+        "address": null
+      },
+      "after": {
+        "name": "Gi0/2",
+        "description": "Research link",
+        "enabled": true,
+        "address": "198.51.100.1/30"
+      }
+    }
+  ]
+}
+APPLY verified
+REPEAT no-change
+HEALTH FAILURE rolled-back
+RESTORED True

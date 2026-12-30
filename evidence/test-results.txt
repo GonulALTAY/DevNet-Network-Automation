@@ -1,0 +1,19 @@
+test_api_validation (test_automation.AutomationTests.test_api_validation) ... ok
+test_apply_and_idempotency (test_automation.AutomationTests.test_apply_and_idempotency) ... ok
+test_changes (test_automation.AutomationTests.test_changes) ... ok
+test_dry_run (test_automation.AutomationTests.test_dry_run) ... ok
+test_duplicate_ip (test_automation.AutomationTests.test_duplicate_ip) ... ok
+test_duplicate_name (test_automation.AutomationTests.test_duplicate_name) ... ok
+test_get_copy (test_automation.AutomationTests.test_get_copy) ... ok
+test_invalid_address (test_automation.AutomationTests.test_invalid_address) ... ok
+test_invalid_bool (test_automation.AutomationTests.test_invalid_bool) ... ok
+test_order (test_automation.AutomationTests.test_order) ... ok
+test_remove (test_automation.AutomationTests.test_remove) ... ok
+test_rollback (test_automation.AutomationTests.test_rollback) ... ok
+test_rollback_conflict (test_automation.AutomationTests.test_rollback_conflict) ... ok
+test_stale_version (test_automation.AutomationTests.test_stale_version) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK

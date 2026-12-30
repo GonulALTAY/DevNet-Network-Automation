@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Gi0/1",
+    "description": "Old label",
+    "enabled": true,
+    "address": "192.0.2.1/30"
+  },
+  {
+    "name": "Gi0/2",
+    "description": "Unused",
+    "enabled": false,
+    "address": null
+  }
+]

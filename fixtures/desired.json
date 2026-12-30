@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Gi0/1",
+    "description": "Management",
+    "enabled": true,
+    "address": "192.0.2.1/30"
+  },
+  {
+    "name": "Gi0/2",
+    "description": "Research link",
+    "enabled": true,
+    "address": "198.51.100.1/30"
+  }
+]
